@@ -1,0 +1,508 @@
+!SESSION 2025-01-29 18:33:45.724 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.8.0_181
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=tr_TR
+Command-line arguments:  -os win32 -ws win32 -arch x86 -data D:\F407VG_SPL
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-01-29 18:33:46.794
+!MESSAGE Loading product manager
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-01-29 18:33:46.800
+!MESSAGE OS info: Windows 10, 10.0, x86
+
+!ENTRY TrueSTUDIO 1 0 2025-01-29 18:33:47.416
+!MESSAGE Target: STM32, Version: 9.3.0, Build date: 20190212-0734, Installation dir: /C:/Program Files (x86)/Atollic/TrueSTUDIO for STM32 9.3.0/ide/
+
+!ENTRY TrueSTUDIO 1 0 2025-01-29 18:33:47.416
+!MESSAGE Workspace: D:\F407VG_SPL
+
+!ENTRY org.eclipse.jface 2 0 2025-01-29 18:33:48.386
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-01-29 18:33:48.386
+!MESSAGE A conflict occurred for ALT+CTRL+T:
+Binding(ALT+CTRL+T,
+	ParameterizedCommand(Command(org.eclipse.team.svn.ui.command.EditPropertiesCommand,Show Properties,
+		,
+		Category(org.eclipse.team.svn.ui.command.category,SVN,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@1c8d68b,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(ALT+CTRL+T,
+	ParameterizedCommand(Command(org.eclipse.tm.terminal.connector.local.command.launch,Open Local Terminal on Selection,
+		,
+		Category(org.eclipse.tm.terminal.view.ui.commands.category,Terminal Commands,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@1a212df,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY com.atollic.truestudio.integration.processorexpert 0 0 2025-01-29 18:33:52.770
+!MESSAGE Atollic TrueSTUDIO Processor Expert integration is up.
+
+!ENTRY edu.hawaii.ics.csdl.jupiter 1 0 2025-01-29 18:33:52.790
+!MESSAGE Code Review is up.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-01-29 18:33:53.741
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\PEKER'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 18:34:13.903
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 18:34:20.370
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.178
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.182
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.185
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.185
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.221
+!MESSAGE F407_LED_BLINK needs property 'com.atollic.truestudio.general.runtimelib.1020304987' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.221
+!MESSAGE Failed to get device info (Debug) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.222
+!MESSAGE Failed to get device info (Debug) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.222
+!MESSAGE Failed to get device info (Debug) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.228
+!MESSAGE F407_LED_BLINK needs property 'com.atollic.truestudio.general.runtimelib.1798464892' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.229
+!MESSAGE Failed to get device info (Release) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.229
+!MESSAGE Failed to get device info (Release) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:34:25.230
+!MESSAGE Failed to get device info (Release) for project F407_LED_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.253
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.254
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.256
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.257
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.293
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:25.293
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:27.991
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:28.178
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:28.366
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:34:28.488
+!MESSAGE Failed to find device info
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-01-29 18:34:41.043
+!MESSAGE Indexed 'F407_LED_BLINK' (35 sources, 78 headers) in 1,57 sec: 9.344 declarations; 30.384 references; 1 unresolved inclusions; 34 syntax errors; 0 unresolved names (%0)
+
+!ENTRY org.eclipse.ui 4 4 2025-01-29 18:47:31.245
+!MESSAGE Referenced part does not exist yet: org.eclipse.ui.views.TaskList.
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 18:48:15.011
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 18:48:20.908
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.064
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.067
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.070
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.071
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.100
+!MESSAGE F407_KNIGHT_RIDER needs property 'com.atollic.truestudio.general.runtimelib.1265089492' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.101
+!MESSAGE Failed to get device info (Debug) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.101
+!MESSAGE Failed to get device info (Debug) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.101
+!MESSAGE Failed to get device info (Debug) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.103
+!MESSAGE F407_KNIGHT_RIDER needs property 'com.atollic.truestudio.general.runtimelib.1710880906' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.103
+!MESSAGE Failed to get device info (Release) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.104
+!MESSAGE Failed to get device info (Release) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 18:48:27.104
+!MESSAGE Failed to get device info (Release) for project F407_KNIGHT_RIDER
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.122
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.123
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.125
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.126
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.155
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:27.155
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:36.899
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:37.061
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:37.201
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 18:48:37.309
+!MESSAGE Failed to find device info
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-01-29 18:48:42.998
+!MESSAGE Indexed 'F407_KNIGHT_RIDER' (35 sources, 78 headers) in 1,4 sec: 9.344 declarations; 30.384 references; 1 unresolved inclusions; 34 syntax errors; 0 unresolved names (%0)
+
+!ENTRY TrueSTUDIO 4 0 2025-01-29 19:03:04.394
+!MESSAGE ST-LINK GDB server failed to start (exit code = 2)
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 5012 2025-01-29 19:03:04.452
+!MESSAGE Error in initializing ST-Link device.
+Reason: (2) ST-Link DLL error.
+
+!ENTRY TrueSTUDIO 4 0 2025-01-29 19:06:36.670
+!MESSAGE ST-LINK GDB server failed to start (exit code = 2)
+
+!ENTRY org.eclipse.cdt.dsf.gdb 4 5012 2025-01-29 19:06:36.738
+!MESSAGE Error in initializing ST-Link device.
+Reason: (2) ST-Link DLL error.
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:13:05.135
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:13:10.353
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.204
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.204
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.207
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.207
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.243
+!MESSAGE F407_BLINK_W_BUTTON needs property 'com.atollic.truestudio.general.runtimelib.1727528770' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.243
+!MESSAGE Failed to get device info (Debug) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.244
+!MESSAGE Failed to get device info (Debug) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.244
+!MESSAGE Failed to get device info (Debug) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.245
+!MESSAGE F407_BLINK_W_BUTTON needs property 'com.atollic.truestudio.general.runtimelib.1762311682' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.245
+!MESSAGE Failed to get device info (Release) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.245
+!MESSAGE Failed to get device info (Release) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:13:16.246
+!MESSAGE Failed to get device info (Release) for project F407_BLINK_W_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.257
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.257
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.263
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.263
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.292
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:16.293
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:18.583
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:18.699
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:18.933
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:13:19.067
+!MESSAGE Failed to find device info
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-01-29 19:13:32.757
+!MESSAGE Indexed 'F407_BLINK_W_BUTTON' (35 sources, 78 headers) in 1,19 sec: 9.344 declarations; 30.384 references; 1 unresolved inclusions; 34 syntax errors; 0 unresolved names (%0)
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:27:16.129
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:27:21.230
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:27:27.218
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.410
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.410
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.415
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.416
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.446
+!MESSAGE F407_PERMANENTLY_BUTTON_BLINK needs property 'com.atollic.truestudio.general.runtimelib.561989361' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.446
+!MESSAGE Failed to get device info (Debug) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.446
+!MESSAGE Failed to get device info (Debug) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.446
+!MESSAGE Failed to get device info (Debug) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.447
+!MESSAGE F407_PERMANENTLY_BUTTON_BLINK needs property 'com.atollic.truestudio.general.runtimelib.561049876' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.447
+!MESSAGE Failed to get device info (Release) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.448
+!MESSAGE Failed to get device info (Release) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:27:36.448
+!MESSAGE Failed to get device info (Release) for project F407_PERMANENTLY_BUTTON_BLINK
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.462
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.463
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.464
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.466
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.499
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:36.499
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:38.780
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:38.903
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:39.032
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:27:39.129
+!MESSAGE Failed to find device info
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-01-29 19:27:52.618
+!MESSAGE Indexed 'F407_PERMANENTLY_BUTTON_BLINK' (35 sources, 78 headers) in 1,71 sec: 9.344 declarations; 30.384 references; 1 unresolved inclusions; 34 syntax errors; 0 unresolved names (%0)
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:39:46.927
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-01-29 19:39:50.576
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.026
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.027
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.030
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.030
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.059
+!MESSAGE F407_EXTI_BUTTON needs property 'com.atollic.truestudio.general.runtimelib.657566789' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.060
+!MESSAGE Failed to get device info (Debug) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.060
+!MESSAGE Failed to get device info (Debug) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.060
+!MESSAGE Failed to get device info (Debug) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.061
+!MESSAGE F407_EXTI_BUTTON needs property 'com.atollic.truestudio.general.runtimelib.1722720194' fixed. Fixing to 'com.atollic.truestudio.ld.general.clib.small'.
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.062
+!MESSAGE Failed to get device info (Release) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.062
+!MESSAGE Failed to get device info (Release) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 2 0 2025-01-29 19:39:57.062
+!MESSAGE Failed to get device info (Release) for project F407_EXTI_BUTTON
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.077
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.078
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.078
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:57.080
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:58.044
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:39:58.045
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:43:44.014
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:43:44.483
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:43:45.488
+!MESSAGE Failed to find device info
+
+!ENTRY com.atollic.truestudio.mbs 4 0 2025-01-29 19:43:45.666
+!MESSAGE Failed to find device info
+
+!ENTRY org.eclipse.cdt.core 1 0 2025-01-29 19:44:16.116
+!MESSAGE Indexed 'F407_EXTI_BUTTON' (35 sources, 78 headers) in 9,98 sec: 9.344 declarations; 30.384 references; 1 unresolved inclusions; 34 syntax errors; 0 unresolved names (%0)
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-01-29 19:59:41.715
+!MESSAGE Unloading product manager
+!SESSION 2025-02-07 17:59:38.378 -----------------------------------------------
+eclipse.buildId=unknown
+java.version=1.8.0_181
+java.vendor=Oracle Corporation
+BootLoader constants: OS=win32, ARCH=x86, WS=win32, NL=tr_TR
+Command-line arguments:  -os win32 -ws win32 -arch x86
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-02-07 17:59:48.485
+!MESSAGE Loading product manager
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-02-07 17:59:48.501
+!MESSAGE OS info: Windows 10, 10.0, x86
+
+!ENTRY TrueSTUDIO 1 0 2025-02-07 17:59:50.831
+!MESSAGE Target: STM32, Version: 9.3.0, Build date: 20190212-0734, Installation dir: /C:/Program Files (x86)/Atollic/TrueSTUDIO for STM32 9.3.0/ide/
+
+!ENTRY TrueSTUDIO 1 0 2025-02-07 17:59:50.831
+!MESSAGE Workspace: D:\F407VG_SPL
+
+!ENTRY org.eclipse.jface 2 0 2025-02-07 17:59:54.655
+!MESSAGE Keybinding conflicts occurred.  They may interfere with normal accelerator operation.
+!SUBENTRY 1 org.eclipse.jface 2 0 2025-02-07 17:59:54.655
+!MESSAGE A conflict occurred for ALT+CTRL+T:
+Binding(ALT+CTRL+T,
+	ParameterizedCommand(Command(org.eclipse.team.svn.ui.command.EditPropertiesCommand,Show Properties,
+		,
+		Category(org.eclipse.team.svn.ui.command.category,SVN,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@65e237,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+Binding(ALT+CTRL+T,
+	ParameterizedCommand(Command(org.eclipse.tm.terminal.connector.local.command.launch,Open Local Terminal on Selection,
+		,
+		Category(org.eclipse.tm.terminal.view.ui.commands.category,Terminal Commands,null,true),
+		org.eclipse.ui.internal.WorkbenchHandlerServiceHandler@48c398,
+		,,true),null),
+	org.eclipse.ui.defaultAcceleratorConfiguration,
+	org.eclipse.ui.contexts.window,,,system)
+
+!ENTRY com.atollic.truestudio.integration.processorexpert 0 0 2025-02-07 18:00:00.695
+!MESSAGE Atollic TrueSTUDIO Processor Expert integration is up.
+
+!ENTRY org.eclipse.egit.ui 2 0 2025-02-07 18:00:00.900
+!MESSAGE Warning: The environment variable HOME is not set. The following directory will be used to store the Git
+user global configuration and to define the default location to store repositories: 'C:\Users\PEKER'. If this is
+not correct please set the HOME environment variable and restart Eclipse. Otherwise Git for Windows and
+EGit might behave differently since they see different configuration options.
+This warning can be switched off on the Team > Git > Confirmations and Warnings preference page.
+
+!ENTRY edu.hawaii.ics.csdl.jupiter 1 0 2025-02-07 18:00:01.000
+!MESSAGE Code Review is up.
+
+!ENTRY com.atollic.truestudio.common.wizards 4 0 2025-02-07 18:00:50.078
+!MESSAGE Failed to find the correct FPU ABI, falling back to Soft. Value: 
+
+!ENTRY com.atollic.truestudio.productmanager 1 0 2025-02-07 18:22:43.329
+!MESSAGE Unloading product manager

@@ -1,0 +1,4 @@
+main.c:11:6:RCC_Config	16	static
+main.c:45:6:Gpio_Config	16	static
+main.c:64:6:Delay_ms	32	static
+main.c:71:5:main	8	static
